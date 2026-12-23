@@ -5,12 +5,13 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if author.googlescholar %}
-  You can also find my articles on <u><a href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
-{% endif %}
+{% comment %} The list lives in _data/publications.yml {% endcomment %}
 
-{% include base_path %}
-
-{% for post in site.publications reversed %}
- {% include archive-single.html %}
-  {% endfor %}
+{% for pub in site.data.publications %}
+<div class="list__item">
+<article class="archive__item">
+<h2 class="archive__item-title">{{ pub.title }}</h2>
+<p>{{ pub.authors }} ({{ pub.year }}). &quot;{{ pub.title }}.&quot; <i>{{ pub.venue }}</i>.{% if pub.details %} {{ pub.details }}.{% endif %}<br><a href="{{ pub.link }}" aria-label="Open publication"><i class="fas fa-fw fa-link zoom" aria-hidden="true"></i></a></p>
+</article>
+</div>
+{% endfor %}
