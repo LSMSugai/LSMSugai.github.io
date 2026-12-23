@@ -11,10 +11,12 @@ layout: compress
     {% include head/custom.html %}
   </head>
 
-  <body>
+  <body class="{% if page.url == '/' %}home{% else %}inner{% endif %}">
 
     {% include browser-upgrade.html %}
     {% include masthead.html %}
+
+    {% unless page.url == '/' %}<div class="corner-logo"><a href="https://www.birds.cornell.edu/"><img src="{{ base_path }}/images/cornell-lab-logo.svg" alt="Cornell Lab of Ornithology"></a></div>{% endunless %}
 
     {{ content }}
 
