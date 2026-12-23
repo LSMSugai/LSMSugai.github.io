@@ -259,3 +259,11 @@
 .home .author__urls-wrapper button { display: none; }
 @media (max-width: 700px) { .home #main { gap: 1.5em; } .home .sidebar { flex-basis: 150px; width: 150px; } .home .author__avatar img { width: 130px; } .author__logo img { width: 150px; } }
 @media (max-width: 480px) { .home #main { flex-direction: column; } }
+/* Yellow profile column on the home page, tighter menu */
+.home .sidebar { box-sizing: border-box; flex-basis: 230px; width: 230px; padding: 1.25em; border-radius: 8px; background: #FFB347; }
+.home .author__logo img { width: 100%; }
+.masthead .greedy-nav .visible-links a { margin: 0 0.5rem; }
+.masthead .greedy-nav .visible-links li:first-child a { margin-left: 0; }
+.masthead .masthead__menu-item--lg { padding-right: 1em; }
+@media (max-width: 700px) { .home .sidebar { flex-basis: 175px; width: 175px; padding: 1em; } }
+@media (max-width: 480px) { .home .sidebar { flex-basis: auto; width: 100%; } .home .author__logo img { max-width: 200px; } }
