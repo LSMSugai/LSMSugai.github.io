@@ -51,3 +51,9 @@
     font-weight: 700;
   }
 }
+/* Dark top bar */
+.masthead { background: #1E2A33; border-bottom: 0; }
+.masthead .greedy-nav { background: transparent; }
+.masthead .greedy-nav a { color: #FFFFFF; }
+.masthead .greedy-nav a:hover { color: #FFB347; }
+.masthead .greedy-nav .hidden-links a, .masthead .greedy-nav .hidden-links a:hover { color: #1E2A33; }
