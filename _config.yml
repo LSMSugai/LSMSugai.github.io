@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Larissa Sayuri M. Sugai"
 title_separator          : "-"
 name                     : &name "Larissa"
-description              : &description "Extension Associate"
+description              : &description "Researcher"
 url                      : https://lsmsugai.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "lsmsugai.github.io"
@@ -87,7 +87,7 @@ author:
   employer         :
   pubmed           :
   googlescholar    : "https://scholar.google.com/citations?user=qVSvUXYAAAAJ&hl=pt-PT&oi=ao"
-  email            : "lariagus@gmail.com"
+  email            : 
   researchgate     : "https://www.researchgate.net/profile/Larissa-Sugai"
   uri              :
   bitbucket        :
@@ -109,7 +109,7 @@ author:
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : "sadjuri"
+  twitter          : 
   vine             :
   weibo            :
   xing             :
