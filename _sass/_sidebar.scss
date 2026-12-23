@@ -237,3 +237,25 @@
     }
   }
 }
+/* Home page: profile as a left column. Other pages: small logo at the top right */
+.home #main { display: flex; align-items: flex-start; gap: 2.5em; }
+.home #main:before, .home #main:after { display: none; }
+.home .sidebar { flex: 0 0 200px; float: none; width: 200px; margin: 0; padding: 0; }
+.home .page { flex: 1 1 auto; float: none; width: auto; min-width: 0; margin: 0; padding: 0; }
+.home .author__avatar, .home .author__content, .home .author__urls-wrapper { display: block; width: 100%; padding: 0; }
+.home .author__avatar img { display: block; width: 160px; max-width: 160px; }
+.home .author__bio { margin: 15px 0; font-size: 0.875em; }
+.home .author__urls-wrapper { cursor: default; }
+.home .author__urls { display: block !important; position: static; margin: 0; padding: 0; border: 0; background: transparent; box-shadow: none; }
+.home .author__urls:before, .home .author__urls:after { display: none; }
+.home .author__urls li { font-size: 0.875em; line-height: 1.8; }
+.home .author__urls a { display: inline; }
+.author__logo { display: block; margin-top: 1.5em; }
+.author__logo img { width: 200px; height: auto; }
+.inner .page, .inner .archive { float: none; width: 100%; margin-left: 0; padding-left: 0; padding-right: 0; }
+.inner .page__title { min-height: 38px; padding-right: 150px; }
+.corner-logo { position: relative; z-index: 5; height: 0; max-width: 1280px; margin: 0 auto; padding: 0 1em; text-align: right; }
+.corner-logo img { width: 136px; height: 38px; margin-top: 1.6em; }
+.home .author__urls-wrapper button { display: none; }
+@media (max-width: 700px) { .home #main { gap: 1.5em; } .home .sidebar { flex-basis: 150px; width: 150px; } .home .author__avatar img { width: 130px; } .author__logo img { width: 150px; } }
+@media (max-width: 480px) { .home #main { flex-direction: column; } }
