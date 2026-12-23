@@ -57,3 +57,8 @@
 .masthead .greedy-nav a { color: #FFFFFF; }
 .masthead .greedy-nav a:hover { color: #FFB347; }
 .masthead .greedy-nav .hidden-links a, .masthead .greedy-nav .hidden-links a:hover { color: #1E2A33; }
+/* Yellow menu button always visible, smaller logo on the home page */
+.masthead .greedy-nav { padding-right: 60px; }
+.masthead .greedy-nav button.hidden { display: block; visibility: visible; }
+.masthead .greedy-nav .hidden-links { z-index: 30; }
+.home .sidebar .author__logo img { width: 70%; }
