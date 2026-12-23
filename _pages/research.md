@@ -12,3 +12,11 @@ I co-coordinate [Coro Pantaneiro](https://coropantanal.org/), the first biome-wi
 Working with landowners, we are building a network of about 350 acoustic recorders and 120 camera traps on ranches across the Pantanal. Artificial intelligence models, refined with expert annotations, identify species in the sounds and images, and each landowner receives the species list, sounds, and images from their property.
 
 With these data, we aim to show the role of ranchers as stewards of biodiversity, understand how species are distributed across space, time, and the flood cycle, and provide biodiversity indicators for payments for ecosystem services, sustainable-ranching programs, and conservation policy.
+
+## Software
+
+I am a co-author of two R packages for working with detections from automated acoustic classifiers, developed with [Diogo B. Provete](https://provetelab.org/software.html) and Liliana Piatti.
+
+**[sheepdog](https://provetelab.org/sheepdog/)** checks whether BirdNET detections are real. It builds sets of clips for manual review, converts confidence scores into probabilities of true detection, and turns the calibrated detections into community matrices. I also contributed to the design of its validation protocol. Available on [CRAN](https://CRAN.R-project.org/package=sheepdog).
+
+**[crywolf](https://provetelab.org/crywolf/)** fits Bayesian occupancy models that account for false positives from automated detectors, with tools to simulate data and run calibration checks. Available on [GitHub](https://github.com/diogoprov/crywolf).
