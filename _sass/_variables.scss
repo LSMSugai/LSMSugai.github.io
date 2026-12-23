@@ -47,24 +47,24 @@ $type-size-syntax           : 0.875em;  // ~14px
    Colors
    ========================================================================== */
 
-$gray                       : #191970;
-$dark-gray                  : mix(#191970, $gray, 5%);
-$darker-gray                : mix(#191970, $gray, 1%);
-$light-gray                 : mix(#191970, $gray, 20%);
-$lighter-gray               : mix(#191970, $gray, 50%);
+$gray                       : #1E2A33;
+$dark-gray                  : #1E2A33;
+$darker-gray                : #1E2A33;
+$light-gray                 : #C9D3DC;
+$lighter-gray               : #F2F5F7;
 
-$body-color                 : #f4f6f6;
-$background-color           : #f4f6f6;
-$code-background-color      : #f4f6f6;
+$body-color                 : #FFFFFF;
+$background-color           : #FFFFFF;
+$code-background-color      : #F2F5F7;
 $code-background-color-dark : $light-gray;
 $text-color                 : $dark-gray;
-$border-color               : $lighter-gray;
+$border-color               : $light-gray;
 
-$primary-color              : #FF4433;
+$primary-color              : #FFB347;
 $success-color              : #62c462;
 $warning-color              : #f89406;
 $danger-color               : #ee5f5b;
-$info-color                 : #191970;
+$info-color                 : #1E2A33;
 
 /* brands */
 $behance-color              : #1769FF;
@@ -91,10 +91,10 @@ $xing-color                 : #006567;
 
 /* links */
 $link-color                 : $info-color;
-$link-color-hover           : mix(#191970, $link-color, 80%);
-$link-color-visited         : mix(#191970, $link-color, 75%);
-$masthead-link-color        : $primary-color;
-$masthead-link-color-hover  : mix(#FF4433, $primary-color, 95%);
+$link-color-hover           : $info-color;
+$link-color-visited         : $info-color;
+$masthead-link-color        : $info-color;
+$masthead-link-color-hover  : $info-color;
 
 
 /*
