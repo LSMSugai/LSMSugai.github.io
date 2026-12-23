@@ -1,4 +1,5 @@
 # main links links
+# items with "more: true" go inside the yellow menu button
 main:
 
   - title: "Home"
@@ -18,6 +19,8 @@ main:
 
   - title: "Posts"
     url: /posts/
+    more: true
 
   - title: "Contact"
     url: /contact/
+    more: true
