@@ -1,0 +1,23 @@
+---
+layout: archive
+title: "Contact"
+permalink: /contact/
+---
+
+<style>
+.contact-form { max-width: 560px; }
+.contact-form label { display: block; margin: 0 0 1.2em; font-weight: 600; }
+.contact-form input, .contact-form textarea { display: block; width: 100%; margin-top: 0.4em; padding: 0.6em; border: 1px solid #C9D3DC; border-radius: 4px; background: #FFFFFF; color: #1E2A33; font: inherit; font-weight: 400; box-shadow: none; }
+.contact-form button { padding: 0.6em 1.6em; border: 0; border-radius: 4px; background: #FFB347; color: #1E2A33; font: inherit; font-weight: 600; cursor: pointer; }
+.contact-form .trap { display: none; }
+</style>
+
+<p>Get in touch. Questions, collaborations, or ideas? Send me a message and I'll get back to you by email.</p>
+
+<form class="contact-form" action="https://formspree.io/f/mrpkojpn" method="POST">
+<label>Name <input type="text" name="name" autocomplete="name" required></label>
+<label>Email <input type="email" name="email" autocomplete="email" required></label>
+<label>Message <textarea name="message" rows="7" required></textarea></label>
+<input class="trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button type="submit">Send</button>
+</form>
