@@ -15,7 +15,7 @@ With these data, we aim to show the role of ranchers as stewards of biodiversity
 
 ## Software
 
-I am a co-author of two R packages for working with detections from automated acoustic classifiers, developed with [Diogo B. Provete](https://provetelab.org/software.html) and Liliana Piatti.
+I am interested in expanding the toolkit for using acoustic monitoring data in robust ecological inference. Some of my efforts in this direction include co-authoring two R packages, developed with [Diogo B. Provete](https://provetelab.org/software.html) and Liliana Piatti.
 
 **[sheepdog](https://provetelab.org/sheepdog/)** checks whether BirdNET detections are real. It builds sets of clips for manual review, converts confidence scores into probabilities of true detection, and turns the calibrated detections into community matrices. I also contributed to the design of its validation protocol. Available on [CRAN](https://CRAN.R-project.org/package=sheepdog).
 
