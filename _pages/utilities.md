@@ -1,6 +1,6 @@
 ---
 permalink: /utilities/
-title: "Utilities"
+title: "Resources"
 ---
 
 ## Sons e Imagens do Pantanal
