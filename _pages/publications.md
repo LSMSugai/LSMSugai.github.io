@@ -30,7 +30,7 @@ author_profile: true
 <h3 class="pub-title">{{ pub.title }}</h3>
 {% if pub.authors contains 'Sugai, LSM' %}{% assign me = 'Sugai, LSM' %}{% else %}{% assign me = 'Sugai, L' %}{% endif %}
 {% capture me_marked %}<span class="pub-me">{{ me }}</span>{% endcapture %}
-<p><span class="pub-authors">{{ pub.authors | replace: me, me_marked }} ({{ pub.year }}).</span> &quot;{{ pub.title }}.&quot; <span class="pub-venue">{{ pub.venue }}</span>.{% if pub.details %} {{ pub.details }}.{% endif %}<br><a href="{{ pub.link }}" aria-label="Open publication"><i class="fas fa-fw fa-link zoom" aria-hidden="true"></i></a></p>
+<p><span class="pub-authors">{{ pub.authors | replace: me, me_marked }} ({{ pub.year }}).</span> <span class="pub-venue">{{ pub.venue }}</span>.{% if pub.details %} {{ pub.details }}.{% endif %}<br><a href="{{ pub.link }}" aria-label="Open publication"><i class="fas fa-fw fa-link zoom" aria-hidden="true"></i></a></p>
 </article>
 </div>
 {% endfor %}
