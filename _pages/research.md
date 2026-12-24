@@ -7,7 +7,7 @@ author_profile: true
 
 ## Coro Pantaneiro: listening to the Pantanal's biodiversity
 
-I co-coordinate [Coro Pantaneiro](https://coropantanal.org/), the first biome-wide sensor-based biodiversity monitoring network in the Pantanal, the largest wetland on Earth. About 95% of the biome is private land, where native habitat persists alongside centuries-old extensive cattle ranching. Yet systematic, biome-wide data on its animal communities is still lacking.
+I co-coordinate [Coro Pantaneiro](https://coropantanal.org/), a biome-wide sensor-based biodiversity monitoring network in the Pantanal, the largest wetland on Earth. About 95% of the biome is private land, where native habitat persists alongside centuries-old extensive cattle ranching. Yet systematic, biome-wide data on its animal communities is still lacking.
 
 Working with landowners, we are building a biome-wide network of acoustic recorders and camera traps across the Pantanal. Artificial intelligence models, refined with expert annotations, identify species in the sounds and images, and each landowner receives the species list, sounds, and images from their property.
 
