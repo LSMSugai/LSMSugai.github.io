@@ -15,7 +15,7 @@ main:
     url: /utilities/
 
   - title: "Curso de bioacústica"
-    url: /bioacustica/
+    url: /curso-de-bioacustica/
     icon: /images/bioacustica.svg
 
   #- title: "Portfolio"
