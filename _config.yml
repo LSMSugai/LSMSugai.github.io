@@ -84,6 +84,8 @@ author:
   avatar           : "profile.png"
   bio              : "Acoustic monitoring of Biodiversity change"
   location         : "Brazil / Ithaca (NY)"
+  bio_pt           : "Monitoramento acústico de mudanças na biodiversidade"
+  location_pt      : "Brasil / Ithaca (NY)"
   employer         :
   pubmed           :
   googlescholar    : "https://scholar.google.com/citations?user=qVSvUXYAAAAJ&hl=pt-PT&oi=ao"
@@ -103,7 +105,8 @@ author:
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
   linkedin         :
-  orcid            :
+  orcid            : "https://orcid.org/0000-0002-6248-291X"
+  lattes           : "https://busca-cv-lattes.cnpq.br/curriculo/9110293696881087"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
