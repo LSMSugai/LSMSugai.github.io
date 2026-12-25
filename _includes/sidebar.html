@@ -1,8 +1,8 @@
 {% include base_path %}
 
-{% if page.url == "/" or page.sidebar %}
+{% if page.url == "/" or page.url == "/pt/" or page.sidebar %}
   <div class="sidebar sticky">
-  {% if page.url == "/" %}
+  {% if page.url == "/" or page.url == "/pt/" %}
     {% include author-profile.html %}
     <a class="author__logo" href="https://www.birds.cornell.edu/"><img src="{{ base_path }}/images/cornell-lab-logo.svg" alt="Cornell Lab of Ornithology"></a>
   {% endif %}
