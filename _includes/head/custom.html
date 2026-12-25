@@ -1,6 +1,10 @@
 {% include base_path %}
 
 <!-- start custom head snippets -->
+{% if page.translation %}
+<link rel="alternate" hreflang="{% if page.lang == "pt" %}pt-BR{% else %}en{% endif %}" href="{{ base_path }}{{ page.url }}">
+<link rel="alternate" hreflang="{% if page.lang == "pt" %}en{% else %}pt-BR{% endif %}" href="{{ base_path }}{{ page.translation }}">
+{% endif %}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap">
 <link rel="apple-touch-icon" sizes="57x57" href="{{ base_path }}/images/apple-touch-icon-57x57.png?v=M44lzPylqQ">
 <link rel="apple-touch-icon" sizes="60x60" href="{{ base_path }}/images/apple-touch-icon-60x60.png?v=M44lzPylqQ">
