@@ -28,3 +28,30 @@ main:
   - title: "Contact"
     url: /contact/
     more: true
+
+# Portuguese menu, shown on the pages with "lang: pt"
+pt:
+
+  - title: "Início"
+    url: /pt/
+
+  - title: "Pesquisa"
+    url: /pt/pesquisa/
+
+  - title: "Publicações"
+    url: /pt/publicacoes/
+
+  - title: "Recursos"
+    url: /pt/recursos/
+
+  - title: "Curso de bioacústica"
+    url: /curso-de-bioacustica/
+    icon: /images/bioacustica.svg
+
+  - title: "Posts"
+    url: /posts/
+    more: true
+
+  - title: "Contato"
+    url: /pt/contato/
+    more: true
