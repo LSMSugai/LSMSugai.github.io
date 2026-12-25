@@ -63,7 +63,7 @@
 .masthead .greedy-nav .hidden-links { z-index: 30; }
 .home .sidebar .author__logo img { width: 70%; }
 /* EN | PT switch, to the left of the yellow menu button */
-.masthead .greedy-nav { padding-right: 135px; }
+.masthead .greedy-nav { min-height: 40px; }
 .masthead .lang-switch { position: absolute; top: 0; right: 62px; height: 100%; display: flex; align-items: center; gap: 6px; color: #C9D3DC; font-size: 0.875em; }
 .masthead .greedy-nav .lang-switch a { display: inline; margin: 0; padding: 4px 2px; font-weight: 400; }
 .masthead .greedy-nav .lang-switch a.is-current { color: #FFB347; font-weight: 700; }
