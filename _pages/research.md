@@ -2,6 +2,7 @@
 layout: archive
 title: "Research"
 permalink: /res.interests/
+translation: /pt/pesquisa/
 author_profile: true
 ---
 

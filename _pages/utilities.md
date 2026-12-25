@@ -1,5 +1,6 @@
 ---
 permalink: /utilities/
+translation: /pt/recursos/
 title: "Resources"
 ---
 

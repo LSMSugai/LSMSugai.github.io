@@ -1,5 +1,6 @@
 ---
 permalink: /
+translation: /pt/
 title: "Welcome aboard!"
 excerpt: "About me"
 author_profile: true
