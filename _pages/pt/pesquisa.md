@@ -9,11 +9,11 @@ author_profile: true
 
 ## Coro Pantaneiro: escutando a biodiversidade do Pantanal
 
-Sou uma das coordenadoras do [Coro Pantaneiro](https://coropantanal.org/), uma rede de monitoramento da biodiversidade baseada em sensores que abrange todo o Pantanal, a maior área úmida do planeta. Cerca de 95% do bioma está em terras privadas, onde a vegetação nativa persiste ao lado de uma pecuária extensiva centenária. Mesmo assim, ainda faltam dados sistemáticos sobre as comunidades animais em todo o bioma.
+Faço parte da coordenação do [Coro Pantaneiro](https://coropantanal.org/), uma rede de monitoramento da biodiversidade baseada em sensores que abrange todo o Pantanal, a maior área úmida do planeta. Cerca de 95% do bioma está em terras privadas, onde a vegetação nativa persiste ao lado de uma pecuária extensiva centenária. Mesmo assim, ainda faltam dados sistemáticos sobre as comunidades animais em todo o bioma.
 
-Em parceria com proprietários rurais, estamos construindo uma rede de gravadores acústicos e armadilhas fotográficas em todo o Pantanal. Modelos de inteligência artificial, refinados com anotações de especialistas, identificam as espécies nos sons e nas imagens, e cada proprietário recebe a lista de espécies, os sons e as imagens da sua propriedade.
+Em parceria com propriedades rurais, estamos construindo uma rede de gravadores acústicos e armadilhas fotográficas em todo o Pantanal. Modelos de inteligência artificial, refinados com anotações de especialistas, identificam as espécies nos sons e nas imagens, e cada propriedade recebe a lista de espécies, os sons e as imagens registrados em sua área.
 
-Com esses dados, queremos mostrar o papel dos pecuaristas como guardiões da biodiversidade, entender como as espécies se distribuem no espaço, no tempo e ao longo do ciclo de cheias, e fornecer indicadores de biodiversidade para pagamentos por serviços ambientais, programas de pecuária sustentável e políticas de conservação.
+Com esses dados, queremos mostrar o papel de quem trabalha com a pecuária no cuidado com a biodiversidade, entender como as espécies se distribuem no espaço, no tempo e ao longo do ciclo de cheias, e fornecer indicadores de biodiversidade para pagamentos por serviços ambientais, programas de pecuária sustentável e políticas de conservação.
 
 ## Software
 
