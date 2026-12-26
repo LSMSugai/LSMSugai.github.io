@@ -1,0 +1,60 @@
+# Uma vez por dia, busca no GoatCounter quantas visitas o site teve por país
+# e grava só esse resumo em dados/visitas.json, que o painel da página principal lê.
+# A chave do GoatCounter fica no segredo GOATCOUNTER_KEY e nunca vai para o site.
+name: Atualizar visitas
+
+on:
+  schedule:
+    - cron: "17 9 * * *"   # todo dia às 9h17 UTC (5h17 em Campo Grande)
+  workflow_dispatch:        # permite rodar na hora, pela aba Actions
+
+permissions:
+  contents: write
+
+jobs:
+  visitas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Buscar as visitas no GoatCounter
+        env:
+          GC_KEY: ${{ secrets.GOATCOUNTER_KEY }}
+          GC_SITE: lariagus
+          GC_DESDE: "2026-12-26"
+        run: |
+          python3 - <<'PY'
+          import json, os, time, urllib.request, urllib.parse, datetime
+          base = f"https://{os.environ['GC_SITE']}.goatcounter.com/api/v0"
+          head = {"Authorization": "Bearer " + os.environ["GC_KEY"], "Content-Type": "application/json"}
+          inicio = os.environ["GC_DESDE"] + "T00:00:00Z"
+          fim = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+          def pega(caminho, **q):
+              q.update(start=inicio, end=fim)
+              req = urllib.request.Request(base + caminho + "?" + urllib.parse.urlencode(q), headers=head)
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  return json.load(r)
+          total = pega("/stats/total").get("total", 0)
+          paises, offset = [], 0
+          while True:
+              r = pega("/stats/locations", limit=100, offset=offset)
+              for s in r.get("stats") or []:
+                  paises.append({"id": s.get("id", ""), "nome": s.get("name", ""), "visitas": s.get("count", 0)})
+              if not r.get("more"):
+                  break
+              offset += 100
+              time.sleep(0.5)
+          paises.sort(key=lambda p: -p["visitas"])
+          os.makedirs("dados", exist_ok=True)
+          with open("dados/visitas.json", "w", encoding="utf-8") as f:
+              json.dump({"desde": os.environ["GC_DESDE"], "atualizado": fim, "total": total, "paises": paises},
+                        f, ensure_ascii=False, indent=1)
+          print("total", total, "países", len(paises))
+          PY
+
+      - name: Gravar o resumo, se mudou
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados/visitas.json
+          git diff --cached --quiet || (git commit -m "Atualiza o resumo de visitas" && git push)
