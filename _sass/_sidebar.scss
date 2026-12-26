@@ -267,3 +267,15 @@
 .masthead .masthead__menu-item--lg { padding-right: 1em; }
 @media (max-width: 700px) { .home .sidebar { flex-basis: 165px; width: 165px; padding-right: 1em; } }
 @media (max-width: 480px) { .home .sidebar { flex-basis: auto; width: 100%; padding: 0 0 0 1em; border-right: 0; border-left: 5px solid #FFB347; } .home .author__logo img { max-width: 200px; } }
+/* Profile column: photo as wide as the text, icons and logo on the same left edge, small flags */
+.home .author__avatar img { width: 100%; max-width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: top; box-sizing: border-box; padding: 0; border: 0; }
+.home .author__urls .fa-fw, .home .author__urls .ai-fw { text-align: left; }
+.home .author__logo { margin-left: -3px; }
+.home .author__urls img.author__flag { display: inline-block; width: 1.3em; height: 0.91em; margin-left: 0.25em; vertical-align: -0.1em; border-radius: 2px; box-shadow: 0 0 0 1px rgba(30, 42, 51, 0.15); }
+/* Phones: profile on the same left edge as the text, wide yellow bar between the profile and the text */
+@media (max-width: 480px) {
+  .home .sidebar { width: calc(100% + 2em); max-width: none; margin: 0 -1em; padding: 0 1em 2em; border-left: 0; border-bottom: 10px solid #FFB347; }
+  .home .author__avatar img { width: 160px; }
+  .home .author__logo { margin-left: -4px; }
+  .home #main .page { margin-top: 1em; }
+}
