@@ -83,9 +83,9 @@ author:
   name             : #"Larissa Sugai"
   avatar           : "profile.png"
   bio              : "Tracking biodiversity change through sound"
-  location         : "Brazil / Ithaca (NY)"
-  bio_pt           : "Acompanhando mudanças na biodiversidade pelo som"
-  location_pt      : "Brasil / Ithaca (NY)"
+  location         : "Brazil"
+  bio_pt           : "Bioacústica das mudanças na biodiversidade"
+  location_pt      : "Brasil"
   employer         :
   pubmed           :
   googlescholar    : "https://scholar.google.com/citations?user=qVSvUXYAAAAJ&hl=pt-PT&oi=ao"
