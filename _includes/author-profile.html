@@ -36,7 +36,7 @@
     <button class="btn btn--inverse">Follow</button>
     <ul class="author__urls social-icons">
       {% if author_location %}
-        <li><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i> {{ author_location }}</li>
+        <li><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i> {{ author_location }}<img class="author__flag" src="{{ base_path }}/images/flag-br.svg" alt="Brasil" title="Brasil"><img class="author__flag" src="{{ base_path }}/images/flag-ms.svg" alt="Mato Grosso do Sul" title="Mato Grosso do Sul"></li>
       {% endif %}
       {% if author.employer %}
         <li><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i> {{ author.employer }}</li>
