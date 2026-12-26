@@ -1,7 +1,7 @@
 ---
 permalink: /
 translation: /pt/
-title: "Welcome aboard!"
+title: "Hi, I'm Larissa"
 excerpt: "About me"
 author_profile: true
 redirect_from:
@@ -9,6 +9,8 @@ redirect_from:
   - /about.html
 ---
 
-I'm an ecologist investigating biodiversity change at multiple spatial and temporal scales. I'm interested in using remote sensing technologies to assess ecological communities. Particularly, I have been using acoustic monitoring to describe assemblages through space and time and to address the causes and consequences of species interactions with the perspective of acoustic activity.
+I'm an ecologist studying how biodiversity changes across space and time. Much of my work starts with sound: I use acoustic monitoring to describe animal communities, track how they change, and understand how species interact.
 
-I'm a Researcher at the [Center for Avian Population Studies, Cornell Lab of Ornithology, Cornell University](https://www.birds.cornell.edu/home/information-science).
+I co-coordinate [Coro Pantaneiro](https://coropantanal.org/), a network of acoustic recorders and camera traps that we are building with landowners across the Pantanal, the largest wetland on Earth. I also co-develop R packages that help turn acoustic data into robust ecological inference.
+
+I'm a Researcher at the [Center for Avian Population Studies](https://www.birds.cornell.edu/home/information-science), Cornell Lab of Ornithology.
