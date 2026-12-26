@@ -1,0 +1,1 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700"><path fill="#009739" d="M0 0h1000v700H0z"/><path fill="#FEDD00" d="M500 85L915 350 500 615 85 350z"/><clipPath id="c"><circle cx="500" cy="350" r="175"/></clipPath><circle cx="500" cy="350" r="175" fill="#012169"/><circle cx="400" cy="700" r="438" fill="none" stroke="#fff" stroke-width="35" clip-path="url(#c)"/></svg>
