@@ -1,12 +1,17 @@
 {
  "desde": "2026-12-26",
- "atualizado": "2026-12-26T16:39:44Z",
- "total": 3,
+ "atualizado": "2026-12-27T09:18:30Z",
+ "total": 21,
  "paises": [
   {
    "id": "BR",
    "nome": "Brazil",
-   "visitas": 3
+   "visitas": 14
+  },
+  {
+   "id": "US",
+   "nome": "United States",
+   "visitas": 7
   }
  ]
 }
