@@ -1,8 +1,8 @@
 # Direitos autorais do curso / Course copyright
 
-**Português.** O conteúdo da pasta `bioacustica/` (curso "Princípios de bioacústica", Base de conhecimento em Bioacústica e Monitoramento acústico) é © 2026 Larissa Sayuri Moreira Sugai. Todos os direitos reservados. Ele não pode ser reutilizado: não é permitido copiar, redistribuir, traduzir, adaptar nem publicar em outro local. A licença MIT deste repositório vale só para o código do tema do site e não se aplica ao curso.
+**Português.** O conteúdo da pasta `bioacustica/` (curso "Bioacústica na prática: da onda sonora à inferência ecológica") é © 2026 Larissa Sayuri Moreira Sugai. Todos os direitos reservados. Ele não pode ser reutilizado: não é permitido copiar, redistribuir, traduzir, adaptar nem publicar em outro local. A licença MIT deste repositório vale só para o código do tema do site e não se aplica ao curso.
 
-**English.** The content of the `bioacustica/` folder (the course "Princípios de bioacústica") is © 2026 Larissa Sayuri Moreira Sugai. All rights reserved. It may not be reused: copying, redistributing, translating, adapting, or publishing it elsewhere is not permitted. The MIT license in this repository covers only the website theme code and does not apply to the course.
+**English.** The content of the `bioacustica/` folder (the course "Bioacústica na prática: da onda sonora à inferência ecológica") is © 2026 Larissa Sayuri Moreira Sugai. All rights reserved. It may not be reused: copying, redistributing, translating, adapting, or publishing it elsewhere is not permitted. The MIT license in this repository covers only the website theme code and does not apply to the course.
 
 # About the website theme
 
