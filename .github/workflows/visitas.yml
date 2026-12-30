@@ -32,8 +32,17 @@ jobs:
           def pega(caminho, **q):
               q.update(start=inicio, end=fim)
               req = urllib.request.Request(base + caminho + "?" + urllib.parse.urlencode(q), headers=head)
-              with urllib.request.urlopen(req, timeout=30) as r:
-                  return json.load(r)
+              # o GoatCounter às vezes responde com erro passageiro: tenta de novo antes de desistir
+              esperas = [15, 30, 60, 120, 240]
+              for i in range(len(esperas) + 1):
+                  try:
+                      with urllib.request.urlopen(req, timeout=30) as r:
+                          return json.load(r)
+                  except OSError as e:
+                      print("tentativa", i + 1, "falhou:", e, flush=True)
+                      if getattr(e, "code", 0) in (401, 403) or i == len(esperas):
+                          raise
+                      time.sleep(esperas[i])
           total = pega("/stats/total").get("total", 0)
           paises, offset = [], 0
           while True:
